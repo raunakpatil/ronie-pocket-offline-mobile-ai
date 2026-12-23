@@ -14,9 +14,14 @@ Chat, talk, draw pictures, set reminders and get things done, even in flight mod
 ![No tracking](https://img.shields.io/badge/tracking-none-22e4ff?style=for-the-badge)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-f2f0ff?style=for-the-badge)](LICENSE)
 
-[**⬇️ Download**](../../releases/latest) · [**🎨 Drawing**](#-uncensored-chat--image-generation-on-your-phone) · [**✨ Features**](#-what-ronie-can-do) · [**🔒 Privacy**](#-privacy-what-leaves-your-phone-and-what-never-does) · [**❓ FAQ**](#-faq) · [**🛠 Build**](#-build-from-source)
+[**⬇️ Download**](../../releases/latest) · [**🧭 How it's made**](https://raunakpatil.com/pocket) · [**🎨 Drawing**](#-uncensored-chat--image-generation-on-your-phone) · [**✨ Features**](#-what-ronie-can-do) · [**🔒 Privacy**](#-privacy-what-leaves-your-phone-and-what-never-does) · [**❓ FAQ**](#-faq) · [**🛠 Build**](#-build-from-source)
 
 </div>
+
+> 🧭 **[Learn how it's made: Ronie Pocket, how an AI runs inside a phone](https://raunakpatil.com/pocket)**: this whole project
+> as 13 short stations for people who have never heard the word “token”. Follow one message from the first token to the
+> last: cut a sentence the way the tokenizer does, guess the brain's real next word, squeeze 9.3 GB into 3.1 GB, beat the
+> memory finder, and finish with an ML engineer practice interview. Every number comes from this project.
 
 <!-- DEMO: replace this comment with a 10–20 s screen recording (GIF or MP4) showing flight mode ON,
      a spoken question, and Ronie answering. Save it as docs/media/demo.gif and use:
