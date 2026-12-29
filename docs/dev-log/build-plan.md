@@ -4,7 +4,7 @@ A fully-local Android personal assistant: all model processing on the phone; onl
 
 Version 2 · 2026-11-08 — adds features learned from [competitor-analysis.md](competitor-analysis.md) (marked 🆕)
 
-**Progress:** see [STATUS.md](STATUS.md) for what's done (ticked), what changed, extras added along the way, and the next steps.
+**Progress:** see [STATUS.md](../../STATUS.md) for what's done (ticked), what changed, extras added along the way, and the next steps.
 
 ### Competitor-driven additions (v2)
 
@@ -28,7 +28,7 @@ Version 2 · 2026-11-08 — adds features learned from [competitor-analysis.md](
 | Item | Decision |
 |---|---|
 | Platform | Android (Kotlin, Jetpack Compose), min SDK 29, target SDK 35 |
-| **Model policy** | ✅ **One curated language model installed per phone.** First run shows all 3 with Ronie's recommendation on top (sizes and RAM shown); no custom imports. See [eval/DECISION.md](eval/DECISION.md) |
+| **Model policy** | ✅ **One curated language model installed per phone.** First run shows all 3 with Ronie's recommendation on top (sizes and RAM shown); no custom imports. See [eval/DECISION.md](../../eval/DECISION.md) |
 | Tier A: Full (≥ 12 GB RAM, Vulkan GPU) | **Gemma 4 E2B** (2.9 GB), GPU by default |
 | Tier B: Standard (≥ 8 GB, dotprod) | **Qwen3.5-2B** (1.2 GB) + `.rpatch` fixes, CPU + KleidiAI |
 | Tier C: Lite (≥ 4 GB) | **Qwen3.5-0.8B** (0.5 GB) + `.rpatch` fixes, CPU + KleidiAI |

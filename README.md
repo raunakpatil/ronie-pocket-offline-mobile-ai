@@ -13,6 +13,7 @@ Chat, talk, draw pictures, set reminders and get things done, even in flight mod
 ![Draws on your phone](https://img.shields.io/badge/image%20generation-on%20your%20phone-ff8a3d?style=for-the-badge)
 ![No tracking](https://img.shields.io/badge/tracking-none-22e4ff?style=for-the-badge)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-f2f0ff?style=for-the-badge)](LICENSE)
+[![Tests](https://img.shields.io/github/actions/workflow/status/raunakpatil/ronie-pocket-offline-mobile-ai/tests.yml?branch=main&label=tests&style=for-the-badge)](https://github.com/raunakpatil/ronie-pocket-offline-mobile-ai/actions/workflows/tests.yml)
 
 [**⬇️ Download**](../../releases/latest) · [**🧭 How it's made**](https://raunakpatil.com/pocket) · [**🎨 Drawing**](#-uncensored-chat--image-generation-on-your-phone) · [**✨ Features**](#-what-ronie-can-do) · [**🔒 Privacy**](#-privacy-what-leaves-your-phone-and-what-never-does) · [**❓ FAQ**](#-faq) · [**🛠 Build**](#-build-from-source)
 
@@ -184,7 +185,9 @@ scripts\build-install.cmd         # builds the app and installs it on a connecte
 scripts\test.cmd                  # unit tests
 ```
 
-Project docs: [build plan](build-plan.md) · [status and roadmap](STATUS.md) · [persona](persona-ronie.md)
+On macOS or Linux, `scripts/test.sh` runs the same unit tests. They need only a JDK and the Android SDK, not the native libraries or a phone, and GitHub runs them on every push and pull request.
+
+Project docs: [build plan](docs/dev-log/build-plan.md) · [status and roadmap](STATUS.md) · [persona](docs/dev-log/persona-ronie.md) · [dev log: every phase's plan and measured results](docs/dev-log/README.md)
 </details>
 
 ## 🗺 Roadmap
