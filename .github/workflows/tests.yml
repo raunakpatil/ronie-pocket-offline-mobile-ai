@@ -1,0 +1,45 @@
+# Runs the JVM unit tests of all three modules on every push to main and every pull request:
+# the engine (prompt format, loop guard), image generation (tokenizer, minors check, engine
+# settings) and the app (chat store, memory tokenizer, tools, vision import, voice G2P, web search).
+# The tests need no phone, model files or internet. They don't need the llama.cpp and
+# stable-diffusion.cpp libraries either, which only a full APK build compiles.
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  unit-tests:
+    name: Unit tests (engine, imagegen, app)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Run the unit tests
+        run: ./scripts/test.sh
+
+      - name: Test reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: "**/build/reports/tests/"
+          retention-days: 7

@@ -1,6 +1,6 @@
 # Ronie Pocket — Status
 
-The single place that shows **what's done, what changed from the plan, what was added along the way, and what's next**. The plan itself is [build-plan.md](build-plan.md); measured results per phase are in `phase*-results.md`.
+The single place that shows **what's done, what changed from the plan, what was added along the way, and what's next**. The plan itself is [build-plan.md](docs/dev-log/build-plan.md); measured results per phase are in `docs/dev-log/phase*-results.md`.
 
 **Updated:** 2026-11-09 · **Last commit:** `34d09e1` (Timer card: live countdown) · **Nothing pushed**
 
@@ -337,11 +337,11 @@ Small features and changes asked for during the build. Add every new one here.
 - ⏳ Still to do: upload the social preview image, record the demo GIF, install-test the release app on a clean phone
 
 ### Phase 7 plan (2026-11-09)
-- ✅ Detailed build plan written: [phase7-plan.md](phase7-plan.md). One brain per process (`BrainHost`) shared by chat and background jobs; IMAP + app password (read-only, drafts only after a confirm card); rules prefilter then Gemma triage with a plain prompt; notifications with feedback buttons (training data for Phase 11); mail tools with injection tests; tasks moved into SQLCipher; daily brief
+- ✅ Detailed build plan written: [phase7-plan.md](docs/dev-log/phase7-plan.md). One brain per process (`BrainHost`) shared by chat and background jobs; IMAP + app password (read-only, drafts only after a confirm card); rules prefilter then Gemma triage with a plain prompt; notifications with feedback buttons (training data for Phase 11); mail tools with injection tests; tasks moved into SQLCipher; daily brief
 - ⏳ Questions for the user when Phase 7 starts: which mailboxes (Outlook needs OAuth), background triage on battery, real-mail eval on the PC, weather city
 
 ### Phase 9 / 9.5 plan (2026-11-09)
-- ✅ Detailed build plan written: [phase9-plan.md](phase9-plan.md). Vision via llama.cpp `mtmd` + Gemma 4 mmproj (engine-level image-aware prefix reuse, share/picker/camera, expense card, 80-image eval); image generation via a bake-off (DreamLite lead, licence-safe fallback) with a code-enforced safety gate
+- ✅ Detailed build plan written: [phase9-plan.md](docs/dev-log/phase9-plan.md). Vision via llama.cpp `mtmd` + Gemma 4 mmproj (engine-level image-aware prefix reuse, share/picker/camera, expense card, 80-image eval); image generation via a bake-off (DreamLite lead, licence-safe fallback) with a code-enforced safety gate
 - ⏳ Open for the user before 9.5's runtime work: non-commercial (better) vs licence-safe (weaker) drawing model
 - ✅ User (2026-11-09): "don't block anything". The plan has no filters except the user's hard limit, enforced in code: nothing sexual involving minors
 

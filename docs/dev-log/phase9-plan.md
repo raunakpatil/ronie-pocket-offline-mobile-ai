@@ -3,7 +3,7 @@
 Written 2026-11-09 for an agent picking this up cold. Follow it in order. Every step lists the files to touch, what "done" looks like, and the check that proves it. Where a fact could not be confirmed while this was written, it is marked **VERIFY**, together with what to do for each possible result. Don't guess past a VERIFY.
 
 Read first, in this order:
-1. [STATUS.md](STATUS.md): what exists today and the decisions log
+1. [STATUS.md](../../STATUS.md): what exists today and the decisions log
 2. [build-plan.md](build-plan.md) §0 and §1: model policy, tiers, privacy rules
 3. [persona-ronie.md](persona-ronie.md): Ronie's voice (image replies must still sound like him)
 4. [phase1-results.md](phase1-results.md): the earlier vision spike (Qwen mmproj on the phone, 2.5 s per image) and the Mirage note

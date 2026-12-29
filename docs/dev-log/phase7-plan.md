@@ -3,9 +3,9 @@
 Written 2026-11-09 for an agent picking this up cold. Follow it in order. Every step lists the files to touch, what "done" looks like, and the check that proves it. Facts that could not be confirmed while this was written are marked **VERIFY**, together with what to do for each possible result. Don't guess past a VERIFY.
 
 Read first:
-1. [STATUS.md](STATUS.md): what exists and the decisions log
+1. [STATUS.md](../../STATUS.md): what exists and the decisions log
 2. [build-plan.md](build-plan.md) §0, §1 and Phase 7: the original intent
-3. [eval/DECISION.md](eval/DECISION.md): why triage uses Gemma 4 E2B with a **plain** system prompt (no persona), and why Qwen 0.8B can't triage
+3. [eval/DECISION.md](../../eval/DECISION.md): why triage uses Gemma 4 E2B with a **plain** system prompt (no persona), and why Qwen 0.8B can't triage
 4. [persona-ronie.md](persona-ronie.md): Ronie's voice for notifications and the daily brief
 5. [phase9-plan.md](phase9-plan.md) §0: the ground rules below are the same; read them there in full
 
